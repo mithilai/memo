@@ -1,0 +1,1153 @@
+{
+  "comparisons": {
+    "primary_full_multi_vs_iterative": {
+      "difference": -0.48148148148148145,
+      "lower_95": -0.5277777777777778,
+      "upper_95": -0.4305555555555556,
+      "topic_count": 36,
+      "replicates": 10000,
+      "bootstrap_seed": 15156
+    },
+    "cross_document_reflections_full_vs_atomic": {
+      "difference": 0.0,
+      "lower_95": -0.013888888888888888,
+      "upper_95": 0.013888888888888888,
+      "topic_count": 36,
+      "replicates": 10000,
+      "bootstrap_seed": 15156
+    },
+    "multi_vs_single_memory_lookup": {
+      "difference": 0.004629629629629629,
+      "lower_95": 0.0,
+      "upper_95": 0.013888888888888888,
+      "topic_count": 36,
+      "replicates": 10000,
+      "bootstrap_seed": 15156
+    }
+  },
+  "baseline_metrics": {
+    "bm25": {
+      "slices": {
+        "overall": {
+          "count": 216,
+          "correct": 141,
+          "abstentions": 91,
+          "support_covered": 72,
+          "support_labeled": 144
+        },
+        "direct": {
+          "count": 72,
+          "correct": 71,
+          "abstentions": 1,
+          "support_covered": 71,
+          "support_labeled": 72
+        },
+        "two_hop": {
+          "count": 72,
+          "correct": 1,
+          "abstentions": 21,
+          "support_covered": 1,
+          "support_labeled": 72
+        },
+        "unanswerable": {
+          "count": 72,
+          "correct": 69,
+          "abstentions": 69,
+          "support_covered": null,
+          "support_labeled": 0
+        },
+        "project_relay_release": {
+          "count": 36,
+          "correct": 0,
+          "abstentions": 19,
+          "support_covered": 0,
+          "support_labeled": 36
+        },
+        "project_relay_telemetry": {
+          "count": 36,
+          "correct": 1,
+          "abstentions": 2,
+          "support_covered": 1,
+          "support_labeled": 36
+        }
+      },
+      "warm_p50_s": 0.17876210000031278,
+      "warm_p95_s": 0.22108345000106056,
+      "calls_by_service": {
+        "executive": 216
+      },
+      "prompt_tokens": 29133,
+      "output_tokens": 1913,
+      "invalid_plans": 0,
+      "bridges_correct": 0,
+      "bridges_attempted": 0,
+      "errors": {
+        "missing_document_support": 72,
+        "false_answer_on_absent_fact": 3
+      }
+    },
+    "base_memory_multi": {
+      "slices": {
+        "overall": {
+          "count": 216,
+          "correct": 27,
+          "abstentions": 74,
+          "support_covered": null,
+          "support_labeled": 0
+        },
+        "direct": {
+          "count": 72,
+          "correct": 0,
+          "abstentions": 10,
+          "support_covered": null,
+          "support_labeled": 0
+        },
+        "two_hop": {
+          "count": 72,
+          "correct": 0,
+          "abstentions": 37,
+          "support_covered": null,
+          "support_labeled": 0
+        },
+        "unanswerable": {
+          "count": 72,
+          "correct": 27,
+          "abstentions": 27,
+          "support_covered": null,
+          "support_labeled": 0
+        },
+        "project_relay_release": {
+          "count": 36,
+          "correct": 0,
+          "abstentions": 24,
+          "support_covered": null,
+          "support_labeled": 0
+        },
+        "project_relay_telemetry": {
+          "count": 36,
+          "correct": 0,
+          "abstentions": 13,
+          "support_covered": null,
+          "support_labeled": 0
+        }
+      },
+      "warm_p50_s": 1.4378044000004593,
+      "warm_p95_s": 1.7502158999996027,
+      "calls_by_service": {
+        "executive": 432,
+        "memory": 384
+      },
+      "prompt_tokens": 67109,
+      "output_tokens": 15563,
+      "invalid_plans": 0,
+      "bridges_correct": 0,
+      "bridges_attempted": 72,
+      "errors": {
+        "false_answer_on_absent_fact": 45,
+        "abstained_on_answerable": 10,
+        "incorrect_answer": 62,
+        "wrong_bridge": 72
+      }
+    },
+    "closed_book": {
+      "slices": {
+        "overall": {
+          "count": 216,
+          "correct": 72,
+          "abstentions": 216,
+          "support_covered": 0,
+          "support_labeled": 144
+        },
+        "direct": {
+          "count": 72,
+          "correct": 0,
+          "abstentions": 72,
+          "support_covered": 0,
+          "support_labeled": 72
+        },
+        "two_hop": {
+          "count": 72,
+          "correct": 0,
+          "abstentions": 72,
+          "support_covered": 0,
+          "support_labeled": 72
+        },
+        "unanswerable": {
+          "count": 72,
+          "correct": 72,
+          "abstentions": 72,
+          "support_covered": null,
+          "support_labeled": 0
+        },
+        "project_relay_release": {
+          "count": 36,
+          "correct": 0,
+          "abstentions": 36,
+          "support_covered": 0,
+          "support_labeled": 36
+        },
+        "project_relay_telemetry": {
+          "count": 36,
+          "correct": 0,
+          "abstentions": 36,
+          "support_covered": 0,
+          "support_labeled": 36
+        }
+      },
+      "warm_p50_s": 0.17600454999956128,
+      "warm_p95_s": 0.21674854999855597,
+      "calls_by_service": {
+        "executive": 216
+      },
+      "prompt_tokens": 15812,
+      "output_tokens": 1944,
+      "invalid_plans": 0,
+      "bridges_correct": 0,
+      "bridges_attempted": 0,
+      "errors": {
+        "missing_document_support": 144
+      }
+    },
+    "iterative_bm25": {
+      "slices": {
+        "overall": {
+          "count": 216,
+          "correct": 170,
+          "abstentions": 73,
+          "support_covered": 104,
+          "support_labeled": 144
+        },
+        "direct": {
+          "count": 72,
+          "correct": 69,
+          "abstentions": 3,
+          "support_covered": 69,
+          "support_labeled": 72
+        },
+        "two_hop": {
+          "count": 72,
+          "correct": 35,
+          "abstentions": 4,
+          "support_covered": 35,
+          "support_labeled": 72
+        },
+        "unanswerable": {
+          "count": 72,
+          "correct": 66,
+          "abstentions": 66,
+          "support_covered": null,
+          "support_labeled": 0
+        },
+        "project_relay_release": {
+          "count": 36,
+          "correct": 34,
+          "abstentions": 2,
+          "support_covered": 34,
+          "support_labeled": 36
+        },
+        "project_relay_telemetry": {
+          "count": 36,
+          "correct": 1,
+          "abstentions": 2,
+          "support_covered": 1,
+          "support_labeled": 36
+        }
+      },
+      "warm_p50_s": 0.4185748500003683,
+      "warm_p95_s": 0.4864274000010482,
+      "calls_by_service": {
+        "executive": 432
+      },
+      "prompt_tokens": 58883,
+      "output_tokens": 4490,
+      "invalid_plans": 0,
+      "bridges_correct": 34,
+      "bridges_attempted": 72,
+      "errors": {
+        "missing_document_support": 40,
+        "false_answer_on_absent_fact": 6
+      }
+    },
+    "reflection_bm25": {
+      "slices": {
+        "overall": {
+          "count": 216,
+          "correct": 143,
+          "abstentions": 134,
+          "support_covered": null,
+          "support_labeled": 0
+        },
+        "direct": {
+          "count": 72,
+          "correct": 71,
+          "abstentions": 0,
+          "support_covered": null,
+          "support_labeled": 0
+        },
+        "two_hop": {
+          "count": 72,
+          "correct": 0,
+          "abstentions": 62,
+          "support_covered": null,
+          "support_labeled": 0
+        },
+        "unanswerable": {
+          "count": 72,
+          "correct": 72,
+          "abstentions": 72,
+          "support_covered": null,
+          "support_labeled": 0
+        },
+        "project_relay_release": {
+          "count": 36,
+          "correct": 0,
+          "abstentions": 34,
+          "support_covered": null,
+          "support_labeled": 0
+        },
+        "project_relay_telemetry": {
+          "count": 36,
+          "correct": 0,
+          "abstentions": 28,
+          "support_covered": null,
+          "support_labeled": 0
+        }
+      },
+      "warm_p50_s": 0.1840603500004363,
+      "warm_p95_s": 0.21597939999992377,
+      "calls_by_service": {
+        "executive": 216
+      },
+      "prompt_tokens": 24210,
+      "output_tokens": 1922,
+      "invalid_plans": 0,
+      "bridges_correct": 0,
+      "bridges_attempted": 0,
+      "errors": {
+        "abstained_on_answerable": 62,
+        "incorrect_answer": 11
+      }
+    },
+    "oracle": {
+      "slices": {
+        "overall": {
+          "count": 216,
+          "correct": 186,
+          "abstentions": 42,
+          "support_covered": 144,
+          "support_labeled": 144
+        },
+        "direct": {
+          "count": 72,
+          "correct": 72,
+          "abstentions": 0,
+          "support_covered": 72,
+          "support_labeled": 72
+        },
+        "two_hop": {
+          "count": 72,
+          "correct": 72,
+          "abstentions": 0,
+          "support_covered": 72,
+          "support_labeled": 72
+        },
+        "unanswerable": {
+          "count": 72,
+          "correct": 42,
+          "abstentions": 42,
+          "support_covered": null,
+          "support_labeled": 0
+        },
+        "project_relay_release": {
+          "count": 36,
+          "correct": 36,
+          "abstentions": 0,
+          "support_covered": 36,
+          "support_labeled": 36
+        },
+        "project_relay_telemetry": {
+          "count": 36,
+          "correct": 36,
+          "abstentions": 0,
+          "support_covered": 36,
+          "support_labeled": 36
+        }
+      },
+      "warm_p50_s": 0.17707159999918076,
+      "warm_p95_s": 0.21537857500152313,
+      "calls_by_service": {
+        "executive": 216
+      },
+      "prompt_tokens": 24162,
+      "output_tokens": 1889,
+      "invalid_plans": 0,
+      "bridges_correct": 0,
+      "bridges_attempted": 0,
+      "errors": {
+        "false_answer_on_absent_fact": 30
+      }
+    }
+  },
+  "adapter_metrics_by_seed": {
+    "full": {
+      "17": {
+        "memory_direct": {
+          "slices": {
+            "overall": {
+              "count": 216,
+              "correct": 31,
+              "abstentions": 26,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "direct": {
+              "count": 72,
+              "correct": 5,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "two_hop": {
+              "count": 72,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "unanswerable": {
+              "count": 72,
+              "correct": 26,
+              "abstentions": 26,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_release": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_telemetry": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            }
+          },
+          "warm_p50_s": 0.33263104999969073,
+          "warm_p95_s": 0.42623332500261313,
+          "calls_by_service": {
+            "memory": 216,
+            "executive": 216
+          },
+          "prompt_tokens": 27832,
+          "output_tokens": 2640,
+          "invalid_plans": 0,
+          "bridges_correct": 0,
+          "bridges_attempted": 0,
+          "errors": {
+            "false_answer_on_absent_fact": 46,
+            "incorrect_answer": 139
+          }
+        },
+        "memory_multi": {
+          "slices": {
+            "overall": {
+              "count": 216,
+              "correct": 8,
+              "abstentions": 23,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "direct": {
+              "count": 72,
+              "correct": 1,
+              "abstentions": 16,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "two_hop": {
+              "count": 72,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "unanswerable": {
+              "count": 72,
+              "correct": 7,
+              "abstentions": 7,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_release": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_telemetry": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            }
+          },
+          "warm_p50_s": 0.9979582500000106,
+          "warm_p95_s": 1.1455238750004355,
+          "calls_by_service": {
+            "executive": 432,
+            "memory": 384
+          },
+          "prompt_tokens": 57357,
+          "output_tokens": 10413,
+          "invalid_plans": 0,
+          "bridges_correct": 9,
+          "bridges_attempted": 72,
+          "errors": {
+            "false_answer_on_absent_fact": 65,
+            "abstained_on_answerable": 16,
+            "incorrect_answer": 64,
+            "wrong_bridge": 63
+          }
+        }
+      },
+      "29": {
+        "memory_direct": {
+          "slices": {
+            "overall": {
+              "count": 216,
+              "correct": 13,
+              "abstentions": 10,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "direct": {
+              "count": 72,
+              "correct": 3,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "two_hop": {
+              "count": 72,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "unanswerable": {
+              "count": 72,
+              "correct": 10,
+              "abstentions": 10,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_release": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_telemetry": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            }
+          },
+          "warm_p50_s": 0.3302636000007624,
+          "warm_p95_s": 0.41135309999936,
+          "calls_by_service": {
+            "memory": 216,
+            "executive": 216
+          },
+          "prompt_tokens": 27822,
+          "output_tokens": 2632,
+          "invalid_plans": 0,
+          "bridges_correct": 0,
+          "bridges_attempted": 0,
+          "errors": {
+            "false_answer_on_absent_fact": 62,
+            "incorrect_answer": 141
+          }
+        },
+        "memory_multi": {
+          "slices": {
+            "overall": {
+              "count": 216,
+              "correct": 8,
+              "abstentions": 28,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "direct": {
+              "count": 72,
+              "correct": 1,
+              "abstentions": 21,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "two_hop": {
+              "count": 72,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "unanswerable": {
+              "count": 72,
+              "correct": 7,
+              "abstentions": 7,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_release": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_telemetry": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            }
+          },
+          "warm_p50_s": 0.9583837500013033,
+          "warm_p95_s": 1.1008812250011033,
+          "calls_by_service": {
+            "executive": 432,
+            "memory": 384
+          },
+          "prompt_tokens": 57238,
+          "output_tokens": 10295,
+          "invalid_plans": 0,
+          "bridges_correct": 5,
+          "bridges_attempted": 72,
+          "errors": {
+            "false_answer_on_absent_fact": 65,
+            "incorrect_answer": 55,
+            "wrong_bridge": 67,
+            "abstained_on_answerable": 21
+          }
+        }
+      },
+      "43": {
+        "memory_direct": {
+          "slices": {
+            "overall": {
+              "count": 216,
+              "correct": 22,
+              "abstentions": 15,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "direct": {
+              "count": 72,
+              "correct": 7,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "two_hop": {
+              "count": 72,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "unanswerable": {
+              "count": 72,
+              "correct": 15,
+              "abstentions": 15,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_release": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_telemetry": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            }
+          },
+          "warm_p50_s": 0.33260340000015276,
+          "warm_p95_s": 0.4306362999986959,
+          "calls_by_service": {
+            "memory": 216,
+            "executive": 216
+          },
+          "prompt_tokens": 27823,
+          "output_tokens": 2603,
+          "invalid_plans": 0,
+          "bridges_correct": 0,
+          "bridges_attempted": 0,
+          "errors": {
+            "false_answer_on_absent_fact": 57,
+            "incorrect_answer": 137
+          }
+        },
+        "memory_multi": {
+          "slices": {
+            "overall": {
+              "count": 216,
+              "correct": 26,
+              "abstentions": 45,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "direct": {
+              "count": 72,
+              "correct": 1,
+              "abstentions": 21,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "two_hop": {
+              "count": 72,
+              "correct": 1,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "unanswerable": {
+              "count": 72,
+              "correct": 24,
+              "abstentions": 24,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_release": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_telemetry": {
+              "count": 36,
+              "correct": 1,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            }
+          },
+          "warm_p50_s": 1.0021873000005144,
+          "warm_p95_s": 1.1606426999996984,
+          "calls_by_service": {
+            "executive": 432,
+            "memory": 384
+          },
+          "prompt_tokens": 57286,
+          "output_tokens": 10358,
+          "invalid_plans": 0,
+          "bridges_correct": 7,
+          "bridges_attempted": 72,
+          "errors": {
+            "false_answer_on_absent_fact": 48,
+            "incorrect_answer": 57,
+            "wrong_bridge": 64,
+            "abstained_on_answerable": 21
+          }
+        }
+      }
+    },
+    "atomic": {
+      "17": {
+        "memory_direct": {
+          "slices": {
+            "overall": {
+              "count": 216,
+              "correct": 25,
+              "abstentions": 17,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "direct": {
+              "count": 72,
+              "correct": 8,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "two_hop": {
+              "count": 72,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "unanswerable": {
+              "count": 72,
+              "correct": 17,
+              "abstentions": 17,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_release": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_telemetry": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            }
+          },
+          "warm_p50_s": 0.35662484999920707,
+          "warm_p95_s": 0.43330539999988105,
+          "calls_by_service": {
+            "memory": 216,
+            "executive": 216
+          },
+          "prompt_tokens": 27819,
+          "output_tokens": 2717,
+          "invalid_plans": 0,
+          "bridges_correct": 0,
+          "bridges_attempted": 0,
+          "errors": {
+            "false_answer_on_absent_fact": 55,
+            "incorrect_answer": 136
+          }
+        },
+        "memory_multi": {
+          "slices": {
+            "overall": {
+              "count": 216,
+              "correct": 11,
+              "abstentions": 22,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "direct": {
+              "count": 72,
+              "correct": 2,
+              "abstentions": 13,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "two_hop": {
+              "count": 72,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "unanswerable": {
+              "count": 72,
+              "correct": 9,
+              "abstentions": 9,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_release": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_telemetry": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            }
+          },
+          "warm_p50_s": 1.0040015499998844,
+          "warm_p95_s": 1.1297507750023215,
+          "calls_by_service": {
+            "executive": 432,
+            "memory": 384
+          },
+          "prompt_tokens": 57338,
+          "output_tokens": 10468,
+          "invalid_plans": 0,
+          "bridges_correct": 11,
+          "bridges_attempted": 72,
+          "errors": {
+            "false_answer_on_absent_fact": 63,
+            "incorrect_answer": 68,
+            "wrong_bridge": 61,
+            "abstained_on_answerable": 13
+          }
+        }
+      },
+      "29": {
+        "memory_direct": {
+          "slices": {
+            "overall": {
+              "count": 216,
+              "correct": 23,
+              "abstentions": 13,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "direct": {
+              "count": 72,
+              "correct": 9,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "two_hop": {
+              "count": 72,
+              "correct": 1,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "unanswerable": {
+              "count": 72,
+              "correct": 13,
+              "abstentions": 13,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_release": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_telemetry": {
+              "count": 36,
+              "correct": 1,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            }
+          },
+          "warm_p50_s": 0.45762740000100166,
+          "warm_p95_s": 0.5893651000005775,
+          "calls_by_service": {
+            "memory": 216,
+            "executive": 216
+          },
+          "prompt_tokens": 27831,
+          "output_tokens": 2633,
+          "invalid_plans": 0,
+          "bridges_correct": 0,
+          "bridges_attempted": 0,
+          "errors": {
+            "false_answer_on_absent_fact": 59,
+            "incorrect_answer": 134
+          }
+        },
+        "memory_multi": {
+          "slices": {
+            "overall": {
+              "count": 216,
+              "correct": 16,
+              "abstentions": 28,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "direct": {
+              "count": 72,
+              "correct": 2,
+              "abstentions": 15,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "two_hop": {
+              "count": 72,
+              "correct": 1,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "unanswerable": {
+              "count": 72,
+              "correct": 13,
+              "abstentions": 13,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_release": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_telemetry": {
+              "count": 36,
+              "correct": 1,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            }
+          },
+          "warm_p50_s": 1.259248350001144,
+          "warm_p95_s": 1.5020758250011568,
+          "calls_by_service": {
+            "executive": 432,
+            "memory": 384
+          },
+          "prompt_tokens": 57284,
+          "output_tokens": 10371,
+          "invalid_plans": 0,
+          "bridges_correct": 12,
+          "bridges_attempted": 72,
+          "errors": {
+            "false_answer_on_absent_fact": 59,
+            "incorrect_answer": 66,
+            "wrong_bridge": 60,
+            "abstained_on_answerable": 15
+          }
+        }
+      },
+      "43": {
+        "memory_direct": {
+          "slices": {
+            "overall": {
+              "count": 216,
+              "correct": 17,
+              "abstentions": 10,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "direct": {
+              "count": 72,
+              "correct": 7,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "two_hop": {
+              "count": 72,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "unanswerable": {
+              "count": 72,
+              "correct": 10,
+              "abstentions": 10,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_release": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_telemetry": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            }
+          },
+          "warm_p50_s": 0.41459034999934374,
+          "warm_p95_s": 0.5162461500012796,
+          "calls_by_service": {
+            "memory": 216,
+            "executive": 216
+          },
+          "prompt_tokens": 27818,
+          "output_tokens": 2632,
+          "invalid_plans": 0,
+          "bridges_correct": 0,
+          "bridges_attempted": 0,
+          "errors": {
+            "false_answer_on_absent_fact": 62,
+            "incorrect_answer": 137
+          }
+        },
+        "memory_multi": {
+          "slices": {
+            "overall": {
+              "count": 216,
+              "correct": 8,
+              "abstentions": 24,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "direct": {
+              "count": 72,
+              "correct": 1,
+              "abstentions": 17,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "two_hop": {
+              "count": 72,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "unanswerable": {
+              "count": 72,
+              "correct": 7,
+              "abstentions": 7,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_release": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            },
+            "project_relay_telemetry": {
+              "count": 36,
+              "correct": 0,
+              "abstentions": 0,
+              "support_covered": null,
+              "support_labeled": 0
+            }
+          },
+          "warm_p50_s": 1.1071183000003657,
+          "warm_p95_s": 1.3384550250002576,
+          "calls_by_service": {
+            "executive": 432,
+            "memory": 384
+          },
+          "prompt_tokens": 57266,
+          "output_tokens": 10322,
+          "invalid_plans": 0,
+          "bridges_correct": 10,
+          "bridges_attempted": 72,
+          "errors": {
+            "false_answer_on_absent_fact": 65,
+            "abstained_on_answerable": 17,
+            "incorrect_answer": 64,
+            "wrong_bridge": 62
+          }
+        }
+      }
+    }
+  }
+}

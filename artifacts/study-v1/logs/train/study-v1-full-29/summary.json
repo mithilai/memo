@@ -1,0 +1,31 @@
+{
+  "samples": 1188,
+  "examples_by_kind": {
+    "depot_relay": 88,
+    "relay_depot": 88,
+    "project_relay": 132,
+    "project_relay_depot": 88,
+    "spare_telemetry": 88,
+    "project_spare": 88,
+    "relay_project": 88,
+    "relay_release": 132,
+    "depot_relay_project": 88,
+    "spare_release": 88,
+    "abstain": 88,
+    "relay_telemetry": 132
+  },
+  "tokens_per_epoch": 56699,
+  "target_tokens_per_epoch": 4506,
+  "parameters": {
+    "trainable": 4399104,
+    "total": 498431872
+  },
+  "optimizer_steps": 225,
+  "elapsed_s": 501.0218449999993,
+  "peak_allocated_bytes": 1278233088,
+  "peak_reserved_bytes": 1749024768,
+  "precision": "bfloat16",
+  "cuda": "12.8",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "adapter": "checkpoints\\epoch-03"
+}
