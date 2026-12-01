@@ -1,0 +1,17 @@
+{
+  "dataset": "smoke",
+  "seeds": [17],
+  "variants": ["full"],
+  "memory_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "memory_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "executive_model": "qwen3:4b-instruct",
+  "executive_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rank": 8,
+  "epochs": 1,
+  "batch_size": 2,
+  "gradient_accumulation": 4,
+  "learning_rate": 0.0002,
+  "max_sequence_tokens": 192,
+  "max_train_seconds": 300,
+  "retrieval_k": 3
+}

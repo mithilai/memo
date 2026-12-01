@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memo-local-study"
+version = "0.1.0"
+description = "Reproducible single-GPU study of parametric memory and retrieval"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch==2.8.0",
+    "transformers==4.55.4",
+    "peft==0.17.1",
+    "accelerate==1.10.1",
+]
+
+[project.scripts]
+memo-study = "memo_study.__main__:main"
+
+[project.urls]
+Repository = "https://github.com/mithilai/memo"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.uv]
+environments = ["sys_platform == 'win32' and platform_machine == 'AMD64'"]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

@@ -1,0 +1,15 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+*.egg-info/
+.env
+.env.*
+/build/
+/dist/
+/data/
+/local/
+/provenance/
+/runs/
+/paper/build/
+/SHA256SUMS
